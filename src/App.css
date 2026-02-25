@@ -1,0 +1,34 @@
+.App-header {
+  background-color: #282c34;
+  min-height: 10vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Align content to top */
+  padding-top: 40px; /* Add some space at the top */
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+/* New navbar styles */
+.navbar {
+  display: flex;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.1); /* slight contrast background */
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.navbar a {
+  color: #61dafb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+.App-link {
+  color: #61dafb;
+}

@@ -1,0 +1,9 @@
+import React from 'react';
+import './style.css';
+export default function Contact() {
+  return (
+    <div className="page-container">
+      <h1>Contact Us</h1>
+    </div>
+  );
+}
